@@ -1,0 +1,10 @@
+{
+  "name": "Giza Plateau 3D",
+  "description": "Interactive 1:1 WGS84 3D Giza Plateau archaeological explorer with modular Three.js architecture, photorealistic PBR monuments, Smart Comfort Meter, and Live GPS tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
